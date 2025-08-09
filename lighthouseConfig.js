@@ -1,0 +1,1 @@
+export const LIGHTHOUSE_API_KEY = '3f6153d6.efa64cd1f2a749459ae87afa45991a52';
